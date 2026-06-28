@@ -2,6 +2,18 @@
 
 Base inicial con `React Native`, `Django` y `Docker` desde el inicio.
 
+## Archivos locales sensibles
+
+Los archivos `.env` reales no se suben al repositorio.
+
+Antes de arrancar, crea tus archivos locales a partir de los ejemplos:
+
+```bash
+cp .env.example .env
+cp backend/.env.example backend/.env
+cp mobile/.env.example mobile/.env
+```
+
 ## Estructura
 
 - `backend/`: API con Django y Django REST Framework.
@@ -46,7 +58,7 @@ EXPO_WEB_PORT=19012
 React Native dentro de Docker sirve para estandarizar el entorno, pero en desarrollo movil real tiene limitaciones normales:
 
 - El telefono no puede usar `localhost` para llegar a Django.
-- Si pruebas en un movil fisico, cambia `mobile/.env` para usar la IP local de tu maquina, por ejemplo:
+- Si pruebas en un movil fisico, cambia tu `mobile/.env` local para usar la IP local de tu maquina, por ejemplo:
 
 ```env
 EXPO_PUBLIC_API_URL=http://192.168.1.25:8010/api
