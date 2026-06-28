@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "La Granja de Elisa",
+    "slug": "la-granja-de-elisa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["android", "ios", "web"],
+    "jsEngine": "hermes"
+  }
+}
